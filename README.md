@@ -1,51 +1,44 @@
 # 🧂 Smart Dispenser
 
-> AI 기반 시각장애인을 위한 스마트 양념 디스펜서
+> **AI 기반 시각장애인을 위한 스마트 양념 디스펜서**
 
 <p align="center">
-<img src="메인사진" width="400">
+  <img width="750" src="https://github.com/user-attachments/assets/3589be44-1e4f-440b-8103-794ef6323118">
 </p>
-<img width="1027" height="684" alt="디스펜서-앱" src="https://github.com/user-attachments/assets/3589be44-1e4f-440b-8103-794ef6323118" />
-
-
----
-<img width="821" height="530" alt="구성도" src="https://github.com/user-attachments/assets/a1352b9e-bcff-49e8-8180-3d7eca293ecb" />
-
-## 📌 프로젝트 소개
-
-시각장애인이 양념의 종류를 구별하고 정량을 계량하는 어려움을 해결하기 위해
-음성 인식과 IoT 기술을 활용한 스마트 양념 디스펜서를 개발하였습니다.
-
-사용자가 음성으로 양념과 양을 입력하면
-AI가 레시피를 분석하고 Raspberry Pi가 양념을 자동으로 정량 배출하는 시스템입니다.
 
 ---
 
-## ✨ 주요 기능
+# 📌 Project Overview
 
-- 🎤 음성 명령(STT)
-- 🤖 AI 레시피 분석
-- 🧂 자동 정량 배출
-- ⚖️ 센서 기반 제어
-- 🔊 음성 안내(TTS)
-- 📱 앱 연동
+시각장애인은 양념의 종류를 구별하거나 필요한 양을 계량하는 데 어려움을 겪습니다.
+
+Smart Dispenser는 이러한 문제를 해결하기 위해 **음성 인식(STT)**, **AI(OpenAI API)**, **IoT(Raspberry Pi)** 기술을 활용하여 사용자가 원하는 양념과 양을 음성으로 입력하면 자동으로 정량 배출하는 스마트 디스펜서입니다.
 
 ---
 
-## 🛠 Tech Stack
+# ✨ Key Features
+
+- 🎤 Google STT 기반 음성 명령 인식
+- 🤖 OpenAI API를 활용한 레시피 분석
+- 🧂 양념 자동 정량 배출
+- ⚖️ Load Cell 기반 무게 측정
+- 🔊 Google TTS 음성 안내
+- 📱 모바일 앱 연동
+- 📡 MQTT 기반 IoT 통신
+
+---
+
+# 🛠 Tech Stack
 
 ### Language
-
 - Python
 
 ### AI
-
 - OpenAI API
 - Google STT
 - Google TTS
 
 ### IoT
-
 - Raspberry Pi 5
 - MQTT
 - GPIO
@@ -53,66 +46,119 @@ AI가 레시피를 분석하고 Raspberry Pi가 양념을 자동으로 정량 �
 - Load Cell
 - HX711
 
----
-
-## 👩‍💻 담당 역할
-
-- 프로젝트 팀장
-- 프로젝트 기획 및 일정 관리
-- Raspberry Pi 기반 하드웨어 개발
-- Python 제어 로직 구현
-- MQTT 통신 설계
-- 센서 및 펌프 제어
-- 하드웨어 테스트 및 디버깅
+### Tools
+- Git
+- GitHub
+- Linux
 
 ---
 
-## 🏗 시스템 구조도
+# 👩‍💻 My Role
 
-<img width="821" height="530" alt="구성도" src="https://github.com/user-attachments/assets/1094997a-978f-4989-8b7e-82ebf36a354e" />
-
-
----
-
-## 📷 프로젝트 사진
-플로우차트
-<img width="673" height="1342" alt="플로우차트" src="https://github.com/user-attachments/assets/d16eb3fd-6804-46b2-b1aa-96a255825eff" />
-
-
-엔티티 관계도
-<img width="790" height="660" alt="엔티티관계도ERD" src="https://github.com/user-attachments/assets/7e9d3e7a-9f81-4159-9d62-d773294afe77" />
-
-서비스 시나리오
-<img width="447" height="347" alt="서비스시나리오" src="https://github.com/user-attachments/assets/ecfeae21-a936-4a96-9dae-8e52c69d046e" />
-
+- ✅ 프로젝트 팀장
+- ✅ 프로젝트 기획 및 일정 관리
+- ✅ Raspberry Pi 기반 하드웨어 개발
+- ✅ Python 제어 로직 구현
+- ✅ MQTT 통신 설계
+- ✅ 센서 및 펌프 제어
+- ✅ 하드웨어 테스트 및 디버깅
+- ✅ 발표 및 프로젝트 문서 작성
 
 ---
 
-## 🔧 Trouble Shooting
+# 🏗 System Architecture
 
-### 1. 정량 배출 오차
-
-펌프의 동작 시간에 따라 배출량 편차가 발생하였습니다.
-
-→ 반복 실험을 통해 시간별 배출량을 측정하고 보정값을 적용하여 정량 배출 정확도를 향상시켰습니다.
+<p align="center">
+  <img width="750" src="https://github.com/user-attachments/assets/1094997a-978f-4989-8b7e-82ebf36a354e">
+</p>
 
 ---
 
-### 2. MQTT 통신 안정화
+# 📑 Project Design
 
-Raspberry Pi와 디바이스 간 통신이 불안정한 문제가 발생했습니다.
+## 🔄 Service Flow
 
-→ 로그 분석과 반복 테스트를 통해 통신 구조를 개선하고 안정적인 데이터 송수신 환경을 구축했습니다.
-
----
-
-### 3. 새로운 기술 습득
-
-IoT 하드웨어 개발 경험이 부족했지만
-데이터시트와 기술 문서를 학습하고 AI를 활용하여 회로와 제어 로직을 검증하며 문제를 해결했습니다.
+<p align="center">
+  <img width="450" src="https://github.com/user-attachments/assets/ecfeae21-a936-4a96-9dae-8e52c69d046e">
+</p>
 
 ---
 
-## 🎥 Demo
+## 🔄 Flow Chart
 
-https://유튜브<img width="1027" height="684" alt="디스펜서-앱" src="https://github.com/user-attachments/assets/614d9f67-5cf6-4b2f-9b08-cafcabb3a5a8" />
+<p align="center">
+  <img width="350" src="https://github.com/user-attachments/assets/d16eb3fd-6804-46b2-b1aa-96a255825eff">
+</p>
+
+---
+
+## 🗄 ERD
+
+<p align="center">
+  <img width="650" src="https://github.com/user-attachments/assets/7e9d3e7a-9f81-4159-9d62-d773294afe77">
+</p>
+
+---
+
+# 🔧 Trouble Shooting
+
+## ① 정량 배출 오차
+
+### 문제
+
+펌프의 동작 시간에 따라 양념 배출량이 일정하지 않아 정량 제어가 어려웠습니다.
+
+### 해결
+
+반복적인 실험을 통해 시간별 배출량을 직접 측정하고 보정값을 적용하여 오차를 최소화하였습니다.
+
+### 결과
+
+정량 배출 정확도를 향상시키고 보다 안정적인 제어가 가능하도록 개선하였습니다.
+
+---
+
+## ② MQTT 통신 안정화
+
+### 문제
+
+Raspberry Pi와 디바이스 간 MQTT 통신 과정에서 연결이 불안정한 문제가 발생하였습니다.
+
+### 해결
+
+로그를 분석하며 원인을 파악하고 반복적인 테스트를 통해 통신 구조를 개선하였습니다.
+
+### 결과
+
+안정적인 데이터 송수신 환경을 구축하여 서비스 신뢰성을 높일 수 있었습니다.
+
+---
+
+## ③ 새로운 기술 학습
+
+### 문제
+
+프로젝트 시작 당시 하드웨어 개발 경험이 부족했습니다.
+
+### 해결
+
+회로 원리와 데이터시트를 학습하고 AI를 활용하여 회로 설계와 코드 검증을 반복하며 문제를 해결했습니다.
+
+### 결과
+
+Raspberry Pi 기반 하드웨어 제어와 IoT 시스템을 직접 구현할 수 있는 역량을 갖추게 되었습니다.
+
+---
+
+# 🎬 Demo Video
+
+▶ [https://youtu.be/LkmkFu7Xxvs](https://www.youtube.com/watch?v=c3B2TxRuZLQ)
+
+---
+
+# 💡 What I Learned
+
+- 프로젝트 기획부터 개발, 테스트까지 전체 개발 프로세스를 경험하였습니다.
+- 새로운 기술을 빠르게 학습하고 실제 프로젝트에 적용하는 역량을 키웠습니다.
+- AI를 단순한 검색 도구가 아닌 학습과 문제 해결을 위한 개발 도구로 적극 활용하였습니다.
+- 팀장으로서 일정 관리와 협업을 경험하며 책임감과 의사소통 능력을 향상시켰습니다.
